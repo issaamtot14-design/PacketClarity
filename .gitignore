@@ -1,0 +1,219 @@
+# ============================================================
+# PacketClarity
+# Git exclusion rules
+# ============================================================
+
+
+# ------------------------------------------------------------
+# Python virtual environments
+# ------------------------------------------------------------
+
+.venv/
+venv/
+env/
+ENV/
+.virtualenv/
+
+
+# ------------------------------------------------------------
+# Python bytecode and cache files
+# ------------------------------------------------------------
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+
+# ------------------------------------------------------------
+# Python testing and development caches
+# ------------------------------------------------------------
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+
+# ------------------------------------------------------------
+# Python build and packaging files
+# ------------------------------------------------------------
+
+build/
+dist/
+*.egg-info/
+*.egg
+
+
+# ------------------------------------------------------------
+# Local environment variables and secrets
+# ------------------------------------------------------------
+
+.env
+.env.*
+!.env.example
+.envrc
+
+secrets/
+credentials/
+credentials.json
+secrets.json
+
+*.pem
+*.key
+*.p12
+*.pfx
+
+
+# ------------------------------------------------------------
+# Machine learning models and serialised objects
+# ------------------------------------------------------------
+
+*.pkl
+*.pickle
+*.joblib
+*.sav
+*.onnx
+*.h5
+*.hdf5
+*.keras
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.model
+
+/models/**
+!/models/**/
+!/models/**/.gitkeep
+
+
+# ------------------------------------------------------------
+# Training datasets and local data
+# ------------------------------------------------------------
+
+/data/**
+!/data/**/
+!/data/**/.gitkeep
+
+/datasets/**
+!/datasets/**/
+!/datasets/**/.gitkeep
+
+*.parquet
+*.feather
+*.arff
+*.npy
+*.npz
+
+
+# ------------------------------------------------------------
+# Network traffic captures
+# ------------------------------------------------------------
+
+*.pcap
+*.pcapng
+*.cap
+
+*.pcap.gz
+*.pcapng.gz
+
+/captures/**
+!/captures/**/
+!/captures/**/.gitkeep
+
+
+# ------------------------------------------------------------
+# Local SQLite databases and associated files
+# ------------------------------------------------------------
+
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+
+
+# ------------------------------------------------------------
+# Application logs
+# ------------------------------------------------------------
+
+*.log
+*.log.*
+
+/logs/**
+!/logs/**/
+!/logs/**/.gitkeep
+
+
+# ------------------------------------------------------------
+# Generated outputs and experimental artefacts
+# ------------------------------------------------------------
+
+/outputs/**
+!/outputs/**/
+!/outputs/**/.gitkeep
+
+/results/**
+!/results/**/
+!/results/**/.gitkeep
+
+/artifacts/**
+!/artifacts/**/
+!/artifacts/**/.gitkeep
+
+/checkpoints/**
+!/checkpoints/**/
+!/checkpoints/**/.gitkeep
+
+
+# ------------------------------------------------------------
+# Temporary files
+# ------------------------------------------------------------
+
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+/tmp/
+/temp/
+
+
+# ------------------------------------------------------------
+# Jupyter Notebook checkpoints
+# ------------------------------------------------------------
+
+.ipynb_checkpoints/
+
+
+# ------------------------------------------------------------
+# Local IDE configuration
+# ------------------------------------------------------------
+
+.vscode/
+.idea/
+
+
+# ------------------------------------------------------------
+# Operating system files
+# ------------------------------------------------------------
+
+.DS_Store
+Thumbs.db
+Desktop.ini
